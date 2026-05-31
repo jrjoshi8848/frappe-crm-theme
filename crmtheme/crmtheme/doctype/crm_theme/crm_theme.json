@@ -1,0 +1,609 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "field:label",
+  "creation": "2024-01-01 00:00:00.000000",
+  "doctype": "DocType",
+  "document_type": "Setup",
+  "engine": "InnoDB",
+  "field_order": [
+    "label",
+    "is_published",
+    "is_default",
+    "brand_section",
+    "primary_color",
+    "primary_button_text",
+    "link_color",
+    "brand_name_text",
+    "brand_subtitle_text",
+    "sidebar_section",
+    "sidebar_bg",
+    "sidebar_border",
+    "sidebar_text",
+    "sidebar_link_text",
+    "sidebar_icon_color",
+    "sidebar_active_bg",
+    "sidebar_active_text",
+    "sidebar_hover_bg",
+    "layout_section",
+    "content_bg",
+    "topbar_bg",
+    "navbar_border",
+    "surfaces_section",
+    "card_bg",
+    "card_hover_bg",
+    "panel_bg",
+    "modal_bg",
+    "dropdown_bg",
+    "forms_section",
+    "input_bg",
+    "input_hover_bg",
+    "input_border",
+    "input_focus_border",
+    "input_focus_bg",
+    "input_text",
+    "input_placeholder",
+    "label_text",
+    "checkbox_color",
+    "focus_ring",
+    "typography_section",
+    "heading_text",
+    "text_primary",
+    "text_body",
+    "text_secondary",
+    "text_muted",
+    "caption_text",
+    "font_family",
+    "borders_section",
+    "border_color",
+    "divider_color",
+    "modal_border",
+    "status_section",
+    "success_bg",
+    "success_text",
+    "warning_bg",
+    "warning_text",
+    "error_bg",
+    "error_text",
+    "info_bg",
+    "info_text",
+    "buttons_section",
+    "button_ghost_hover",
+    "danger_text",
+    "danger_hover_bg",
+    "lists_section",
+    "list_toolbar_bg",
+    "list_toolbar_text",
+    "list_filter_bg",
+    "list_filter_text",
+    "list_filter_placeholder",
+    "filter_badge_bg",
+    "filter_badge_text",
+    "table_header_bg",
+    "table_header_text",
+    "table_body_bg",
+    "table_body_text",
+    "table_body_secondary_text",
+    "table_icon_color",
+    "table_row_hover",
+    "table_row_selected",
+    "table_row_selected_hover",
+    "table_row_border",
+    "kanban_column_bg",
+    "panels_section",
+    "side_panel_bg",
+    "side_panel_border",
+    "misc_section",
+    "dropdown_item_hover",
+    "avatar_bg",
+    "notification_dot",
+    "tab_active_text",
+    "tab_inactive_text",
+    "breadcrumb_text",
+    "badge_text"
+  ],
+  "fields": [
+    {
+      "fieldname": "label",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "label": "Label",
+      "reqd": 1,
+      "unique": 1
+    },
+    {
+      "fieldname": "is_published",
+      "fieldtype": "Check",
+      "default": "0",
+      "in_list_view": 1,
+      "label": "Published to users"
+    },
+    {
+      "fieldname": "is_default",
+      "fieldtype": "Check",
+      "default": "0",
+      "in_list_view": 1,
+      "label": "Org default"
+    },
+    {
+      "fieldname": "brand_section",
+      "fieldtype": "Section Break",
+      "label": "Brand & accent"
+    },
+    {
+      "fieldname": "primary_color",
+      "fieldtype": "Color",
+      "label": "Primary / accent"
+    },
+    {
+      "fieldname": "primary_button_text",
+      "fieldtype": "Color",
+      "label": "Primary button text"
+    },
+    {
+      "fieldname": "link_color",
+      "fieldtype": "Color",
+      "label": "Links"
+    },
+    {
+      "fieldname": "brand_name_text",
+      "fieldtype": "Color",
+      "label": "Brand name (sidebar header)"
+    },
+    {
+      "fieldname": "brand_subtitle_text",
+      "fieldtype": "Color",
+      "label": "Brand subtitle (user name)"
+    },
+    {
+      "fieldname": "sidebar_section",
+      "fieldtype": "Section Break",
+      "label": "Sidebar & navigation"
+    },
+    {
+      "fieldname": "sidebar_bg",
+      "fieldtype": "Color",
+      "label": "Sidebar background"
+    },
+    {
+      "fieldname": "sidebar_border",
+      "fieldtype": "Color",
+      "label": "Sidebar border"
+    },
+    {
+      "fieldname": "sidebar_text",
+      "fieldtype": "Color",
+      "label": "Section headers"
+    },
+    {
+      "fieldname": "sidebar_link_text",
+      "fieldtype": "Color",
+      "label": "Nav link text"
+    },
+    {
+      "fieldname": "sidebar_icon_color",
+      "fieldtype": "Color",
+      "label": "Nav icons"
+    },
+    {
+      "fieldname": "sidebar_active_bg",
+      "fieldtype": "Color",
+      "label": "Active item background"
+    },
+    {
+      "fieldname": "sidebar_active_text",
+      "fieldtype": "Color",
+      "label": "Active item text"
+    },
+    {
+      "fieldname": "sidebar_hover_bg",
+      "fieldtype": "Color",
+      "label": "Nav hover background"
+    },
+    {
+      "fieldname": "layout_section",
+      "fieldtype": "Section Break",
+      "label": "Layout & header"
+    },
+    {
+      "fieldname": "content_bg",
+      "fieldtype": "Color",
+      "label": "Main content background"
+    },
+    {
+      "fieldname": "topbar_bg",
+      "fieldtype": "Color",
+      "label": "Top header bar"
+    },
+    {
+      "fieldname": "navbar_border",
+      "fieldtype": "Color",
+      "label": "Header bottom border"
+    },
+    {
+      "fieldname": "surfaces_section",
+      "fieldtype": "Section Break",
+      "label": "Cards & popups"
+    },
+    {
+      "fieldname": "card_bg",
+      "fieldtype": "Color",
+      "label": "Card background"
+    },
+    {
+      "fieldname": "card_hover_bg",
+      "fieldtype": "Color",
+      "label": "Card hover background"
+    },
+    {
+      "fieldname": "panel_bg",
+      "fieldtype": "Color",
+      "label": "Panel background"
+    },
+    {
+      "fieldname": "modal_bg",
+      "fieldtype": "Color",
+      "label": "Modal background"
+    },
+    {
+      "fieldname": "dropdown_bg",
+      "fieldtype": "Color",
+      "label": "Dropdown background"
+    },
+    {
+      "fieldname": "forms_section",
+      "fieldtype": "Section Break",
+      "label": "Forms & inputs"
+    },
+    {
+      "fieldname": "input_bg",
+      "fieldtype": "Color",
+      "label": "Input background"
+    },
+    {
+      "fieldname": "input_hover_bg",
+      "fieldtype": "Color",
+      "label": "Input hover background"
+    },
+    {
+      "fieldname": "input_border",
+      "fieldtype": "Color",
+      "label": "Input border"
+    },
+    {
+      "fieldname": "input_focus_border",
+      "fieldtype": "Color",
+      "label": "Input focus border"
+    },
+    {
+      "fieldname": "input_focus_bg",
+      "fieldtype": "Color",
+      "label": "Input focus background"
+    },
+    {
+      "fieldname": "input_text",
+      "fieldtype": "Color",
+      "label": "Input text"
+    },
+    {
+      "fieldname": "input_placeholder",
+      "fieldtype": "Color",
+      "label": "Placeholder text"
+    },
+    {
+      "fieldname": "label_text",
+      "fieldtype": "Color",
+      "label": "Field labels"
+    },
+    {
+      "fieldname": "checkbox_color",
+      "fieldtype": "Color",
+      "label": "Checkbox / radio checked"
+    },
+    {
+      "fieldname": "focus_ring",
+      "fieldtype": "Color",
+      "label": "Focus ring"
+    },
+    {
+      "fieldname": "typography_section",
+      "fieldtype": "Section Break",
+      "label": "Typography"
+    },
+    {
+      "fieldname": "heading_text",
+      "fieldtype": "Color",
+      "label": "Page & section headings"
+    },
+    {
+      "fieldname": "text_primary",
+      "fieldtype": "Color",
+      "label": "Strong emphasis text"
+    },
+    {
+      "fieldname": "text_body",
+      "fieldtype": "Color",
+      "label": "Body / paragraph text"
+    },
+    {
+      "fieldname": "text_secondary",
+      "fieldtype": "Color",
+      "label": "Secondary text"
+    },
+    {
+      "fieldname": "text_muted",
+      "fieldtype": "Color",
+      "label": "Muted / hints"
+    },
+    {
+      "fieldname": "caption_text",
+      "fieldtype": "Color",
+      "label": "Captions & metadata"
+    },
+    {
+      "fieldname": "font_family",
+      "fieldtype": "Data",
+      "label": "Font (Google Font name)"
+    },
+    {
+      "fieldname": "borders_section",
+      "fieldtype": "Section Break",
+      "label": "Borders & dividers"
+    },
+    {
+      "fieldname": "border_color",
+      "fieldtype": "Color",
+      "label": "Default border"
+    },
+    {
+      "fieldname": "divider_color",
+      "fieldtype": "Color",
+      "label": "Dividers"
+    },
+    {
+      "fieldname": "modal_border",
+      "fieldtype": "Color",
+      "label": "Modal border"
+    },
+    {
+      "fieldname": "status_section",
+      "fieldtype": "Section Break",
+      "label": "Status colors"
+    },
+    {
+      "fieldname": "success_bg",
+      "fieldtype": "Color",
+      "label": "Success background"
+    },
+    {
+      "fieldname": "success_text",
+      "fieldtype": "Color",
+      "label": "Success text"
+    },
+    {
+      "fieldname": "warning_bg",
+      "fieldtype": "Color",
+      "label": "Warning background"
+    },
+    {
+      "fieldname": "warning_text",
+      "fieldtype": "Color",
+      "label": "Warning text"
+    },
+    {
+      "fieldname": "error_bg",
+      "fieldtype": "Color",
+      "label": "Error background"
+    },
+    {
+      "fieldname": "error_text",
+      "fieldtype": "Color",
+      "label": "Error text"
+    },
+    {
+      "fieldname": "info_bg",
+      "fieldtype": "Color",
+      "label": "Info background"
+    },
+    {
+      "fieldname": "info_text",
+      "fieldtype": "Color",
+      "label": "Info text"
+    },
+    {
+      "fieldname": "buttons_section",
+      "fieldtype": "Section Break",
+      "label": "Buttons"
+    },
+    {
+      "fieldname": "button_ghost_hover",
+      "fieldtype": "Color",
+      "label": "Ghost button hover"
+    },
+    {
+      "fieldname": "danger_text",
+      "fieldtype": "Color",
+      "label": "Danger action text"
+    },
+    {
+      "fieldname": "danger_hover_bg",
+      "fieldtype": "Color",
+      "label": "Danger hover background"
+    },
+    {
+      "fieldname": "lists_section",
+      "fieldtype": "Section Break",
+      "label": "Lists & tables"
+    },
+    {
+      "fieldname": "list_toolbar_bg",
+      "fieldtype": "Color",
+      "label": "Toolbar background"
+    },
+    {
+      "fieldname": "list_toolbar_text",
+      "fieldtype": "Color",
+      "label": "Toolbar button text"
+    },
+    {
+      "fieldname": "list_filter_bg",
+      "fieldtype": "Color",
+      "label": "Quick filter input background"
+    },
+    {
+      "fieldname": "list_filter_text",
+      "fieldtype": "Color",
+      "label": "Quick filter input text"
+    },
+    {
+      "fieldname": "list_filter_placeholder",
+      "fieldtype": "Color",
+      "label": "Quick filter placeholder"
+    },
+    {
+      "fieldname": "filter_badge_bg",
+      "fieldtype": "Color",
+      "label": "Filter count badge background"
+    },
+    {
+      "fieldname": "filter_badge_text",
+      "fieldtype": "Color",
+      "label": "Filter count badge text"
+    },
+    {
+      "fieldname": "table_header_bg",
+      "fieldtype": "Color",
+      "label": "Column header bar background"
+    },
+    {
+      "fieldname": "table_header_text",
+      "fieldtype": "Color",
+      "label": "Column header labels"
+    },
+    {
+      "fieldname": "table_body_bg",
+      "fieldtype": "Color",
+      "label": "List body background"
+    },
+    {
+      "fieldname": "table_body_text",
+      "fieldtype": "Color",
+      "label": "Primary column text"
+    },
+    {
+      "fieldname": "table_body_secondary_text",
+      "fieldtype": "Color",
+      "label": "Secondary column text"
+    },
+    {
+      "fieldname": "table_icon_color",
+      "fieldtype": "Color",
+      "label": "Row icons"
+    },
+    {
+      "fieldname": "table_row_hover",
+      "fieldtype": "Color",
+      "label": "Row hover background"
+    },
+    {
+      "fieldname": "table_row_selected",
+      "fieldtype": "Color",
+      "label": "Selected row background"
+    },
+    {
+      "fieldname": "table_row_selected_hover",
+      "fieldtype": "Color",
+      "label": "Selected row hover"
+    },
+    {
+      "fieldname": "table_row_border",
+      "fieldtype": "Color",
+      "label": "Row divider lines"
+    },
+    {
+      "fieldname": "kanban_column_bg",
+      "fieldtype": "Color",
+      "label": "Kanban column background"
+    },
+    {
+      "fieldname": "panels_section",
+      "fieldtype": "Section Break",
+      "label": "Side panels"
+    },
+    {
+      "fieldname": "side_panel_bg",
+      "fieldtype": "Color",
+      "label": "Detail panel background"
+    },
+    {
+      "fieldname": "side_panel_border",
+      "fieldtype": "Color",
+      "label": "Detail panel border"
+    },
+    {
+      "fieldname": "misc_section",
+      "fieldtype": "Section Break",
+      "label": "Misc"
+    },
+    {
+      "fieldname": "dropdown_item_hover",
+      "fieldtype": "Color",
+      "label": "Dropdown item hover"
+    },
+    {
+      "fieldname": "avatar_bg",
+      "fieldtype": "Color",
+      "label": "Avatar placeholder"
+    },
+    {
+      "fieldname": "notification_dot",
+      "fieldtype": "Color",
+      "label": "Notification indicator"
+    },
+    {
+      "fieldname": "tab_active_text",
+      "fieldtype": "Color",
+      "label": "Active tab text"
+    },
+    {
+      "fieldname": "tab_inactive_text",
+      "fieldtype": "Color",
+      "label": "Inactive tab text"
+    },
+    {
+      "fieldname": "breadcrumb_text",
+      "fieldtype": "Color",
+      "label": "Breadcrumb text"
+    },
+    {
+      "fieldname": "badge_text",
+      "fieldtype": "Color",
+      "label": "Badge label text"
+    }
+  ],
+  "index_web_pages_for_search": 1,
+  "links": [],
+  "modified": "2024-01-01 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "crmtheme",
+  "name": "CRM Theme",
+  "naming_rule": "By fieldname",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 1,
+      "read": 1,
+      "role": "System Manager",
+      "write": 1
+    },
+    {
+      "read": 1,
+      "role": "All"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 1
+}

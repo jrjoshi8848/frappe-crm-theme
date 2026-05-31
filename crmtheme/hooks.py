@@ -4,11 +4,20 @@ app_publisher = "JR Joshi"
 app_description = "Custom themes for CRM"
 app_email = "email@email.com"
 app_license = "mit"
-
+required_apps = ["crm"]
 # Apps
 # ------------------
 
 # required_apps = []
+
+fixtures = [
+    {
+        "dt": "CRM Theme", 
+        "filters": [
+            ["name", "in", ["Corporate Blue", "Test Theme 2", "Light green", "Hyperce", "Dark Theme"]]
+        ]
+    }
+]
 
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [

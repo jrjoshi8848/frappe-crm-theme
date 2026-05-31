@@ -1,32 +1,31 @@
-### crmtheme
+## CrmTheme
 
-Custom themes for CRM
+Custom color themes for Frappe CRM. Admins create and publish themes; users pick one from the user menu.
 
-### Installation
-
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
+### Setup
 
 ```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch main
-bench install-app crmtheme
+# Install the app on your site
+bench --site yoursite.local install-app crmtheme
+bench --site yoursite.local migrate
+
+# Build the themed CRM frontend (deploys to apps/crm/crm/public/frontend)
+cd apps/crmtheme/frontend
+yarn
+yarn build
+
+bench --site yoursite.local clear-cache
 ```
 
-### Contributing
+Re-run `yarn build` in `apps/crmtheme/frontend` after updating CRM or crmtheme overrides.
 
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
+### Usage
 
-```bash
-cd apps/crmtheme
-pre-commit install
-```
+1. Open CRM → Settings → **Themes** (System Manager only).
+2. Create a theme, set colours, mark **Published**, optionally **Org default**.
+3. Users switch themes from the user dropdown → **Color theme** swatches.
 
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
+Light/dark/system appearance remains under Settings → Preferences.
 
 ### License
 

@@ -1,0 +1,11 @@
+{
+  "name": "crmtheme-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "node custom-build.js"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.2.0"
+  }
+}

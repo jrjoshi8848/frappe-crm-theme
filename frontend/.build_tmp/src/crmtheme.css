@@ -1,0 +1,283 @@
+/* crmtheme: scoped overrides using --crmtheme-* variables */
+
+html.crmtheme-active {
+  font-family: var(--crmtheme-font, inherit);
+}
+
+html.crmtheme-active input[type='checkbox'],
+html.crmtheme-active input[type='radio'] {
+  accent-color: var(--crmtheme-primary, var(--surface-blue-2));
+}
+
+/* Sidebar shell */
+html.crmtheme-active .border-r.bg-surface-menu-bar {
+  border-color: var(--crmtheme-sidebar-border, var(--outline-gray-1)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-5,
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-6 {
+  color: var(--crmtheme-sidebar-section-text, var(--text-ink-gray-5)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-8,
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-7 {
+  color: var(--crmtheme-sidebar-link-text, var(--text-ink-gray-8)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-7.size-4,
+html.crmtheme-active .border-r.bg-surface-menu-bar svg.text-ink-gray-7,
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-ink-gray-7:not(.text-sm) {
+  color: var(--crmtheme-sidebar-icon, var(--text-ink-gray-7)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .bg-surface-selected {
+  background-color: var(--crmtheme-sidebar-active-bg, var(--surface-selected)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .hover\:bg-surface-gray-2:hover,
+html.crmtheme-active .border-r.bg-surface-menu-bar button:hover {
+  background-color: var(--crmtheme-sidebar-hover-bg, var(--surface-gray-2)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .bg-surface-selected span {
+  color: var(--crmtheme-sidebar-active-text, var(--text-ink-gray-9)) !important;
+}
+
+/* Brand block in sidebar (CRM name + user name) */
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-base.font-medium.text-ink-gray-9 {
+  color: var(--crmtheme-brand-name-text, var(--text-ink-gray-9)) !important;
+}
+
+html.crmtheme-active .border-r.bg-surface-menu-bar .text-sm.text-ink-gray-7.leading-none {
+  color: var(--crmtheme-brand-subtitle-text, var(--text-ink-gray-7)) !important;
+}
+
+/* Body & paragraph text (main content area) */
+html.crmtheme-active .flex-1.flex.flex-col .text-ink-gray-8,
+html.crmtheme-active .flex-1.flex.flex-col .text-p-base,
+html.crmtheme-active .flex-1.flex.flex-col p {
+  color: var(--text-ink-gray-8);
+}
+
+html.crmtheme-active .text-ink-gray-6 {
+  color: var(--text-ink-gray-6);
+}
+
+/* Page & section headings */
+html.crmtheme-active .text-2xl.font-medium.text-ink-gray-9,
+html.crmtheme-active .text-lg.font-medium.text-ink-gray-9,
+html.crmtheme-active .text-base.font-semibold.text-ink-gray-9 {
+  color: var(--crmtheme-heading-text, var(--text-ink-gray-9)) !important;
+}
+
+/* Form input text (independent from body text) */
+html.crmtheme-active .form-input,
+html.crmtheme-active .form-textarea,
+html.crmtheme-active .form-select,
+html.crmtheme-active input[type='text'],
+html.crmtheme-active input[type='email'],
+html.crmtheme-active input[type='number'],
+html.crmtheme-active input[type='search'],
+html.crmtheme-active input[type='password'],
+html.crmtheme-active textarea,
+html.crmtheme-active select {
+  color: var(--crmtheme-input-text, var(--text-ink-gray-8));
+}
+
+/* Primary buttons */
+html.crmtheme-active button.bg-surface-blue-2,
+html.crmtheme-active [data-theme='blue'],
+html.crmtheme-active .bg-surface-blue-2.text-white {
+  color: var(--crmtheme-primary-button-text, var(--text-ink-white)) !important;
+}
+
+/* Tabs */
+html.crmtheme-active .TabButtons .text-ink-gray-9,
+html.crmtheme-active [class*='TabButtons'] .font-medium.text-ink-gray-9 {
+  color: var(--crmtheme-tab-active-text, var(--text-ink-gray-9)) !important;
+}
+
+html.crmtheme-active .TabButtons .text-ink-gray-5,
+html.crmtheme-active [class*='TabButtons'] .text-ink-gray-5 {
+  color: var(--crmtheme-tab-inactive-text, var(--text-ink-gray-5)) !important;
+}
+
+/* Breadcrumbs */
+html.crmtheme-active .Breadcrumbs,
+html.crmtheme-active [class*='breadcrumb'] {
+  color: var(--crmtheme-breadcrumb-text, var(--text-ink-gray-5));
+}
+
+/* Badges */
+html.crmtheme-active .Badge,
+html.crmtheme-active [class*='Badge'] {
+  color: var(--crmtheme-badge-text, inherit);
+}
+
+/* Top header */
+html.crmtheme-active #app-header {
+  background-color: var(--crmtheme-topbar-bg, var(--surface-white));
+  border-color: var(--crmtheme-navbar-border, var(--outline-gray-1));
+}
+
+/* Cards with hover (notes, list items) */
+html.crmtheme-active .hover\:bg-surface-menu-bar:hover {
+  background-color: var(--crmtheme-card-hover, var(--surface-menu-bar)) !important;
+}
+
+/* Dropdowns & autocomplete popups */
+html.crmtheme-active .bg-surface-modal.shadow-2xl,
+html.crmtheme-active [class*='rounded-lg'][class*='bg-surface-modal'] {
+  background-color: var(--crmtheme-dropdown-bg, var(--surface-modal));
+  border-color: var(--crmtheme-modal-border, var(--outline-gray-modals));
+}
+
+/* Dropdown / menu item hover */
+html.crmtheme-active .hover\:bg-surface-gray-2:hover,
+html.crmtheme-active .hover\:bg-surface-gray-3:hover {
+  /* only enhance when custom hover set — frappe tokens already apply via :root */
+}
+
+html.crmtheme-active .group:hover .hover\:bg-surface-gray-3,
+html.crmtheme-active [role='menuitem']:hover,
+html.crmtheme-active [role='option']:hover {
+  background-color: var(--crmtheme-dropdown-item-hover, var(--surface-gray-3));
+}
+
+/* Ghost / subtle button hover in toolbars */
+html.crmtheme-active #app-header button:hover,
+html.crmtheme-active .ViewControls button:hover {
+  background-color: var(--crmtheme-button-ghost-hover, var(--surface-gray-2));
+}
+
+/* Form focus background */
+html.crmtheme-active .form-input:focus,
+html.crmtheme-active .form-textarea:focus,
+html.crmtheme-active .form-select:focus,
+html.crmtheme-active input:focus,
+html.crmtheme-active textarea:focus,
+html.crmtheme-active select:focus {
+  background-color: var(--crmtheme-input-focus-bg, var(--surface-white));
+}
+
+/* Side panel (deal/lead detail sections) */
+html.crmtheme-active .sections .section-border,
+html.crmtheme-active .SidePanelLayout .section-border {
+  border-color: var(--crmtheme-side-panel-border, var(--outline-gray-2));
+}
+
+html.crmtheme-active .SidePanelLayout,
+html.crmtheme-active .sections.flex.flex-col {
+  background-color: var(--crmtheme-side-panel-bg, transparent);
+}
+
+/* Lists & tables — frappe-ui ListView (div grid, not HTML table) */
+
+/* Toolbar: Filter, Sort, Columns row */
+html.crmtheme-active .ViewControls,
+html.crmtheme-active [class*='ViewControls'] {
+  background-color: var(--crmtheme-list-toolbar-bg, transparent);
+}
+
+html.crmtheme-active .ViewControls button,
+html.crmtheme-active .ViewControls .text-ink-gray-7,
+html.crmtheme-active .ViewControls .text-ink-gray-8 {
+  color: var(--crmtheme-list-toolbar-text, inherit);
+}
+
+/* Quick filter inputs (Status, Email, Phone…) */
+html.crmtheme-active .ViewControls .form-control,
+html.crmtheme-active .ViewControls .min-w-36 input,
+html.crmtheme-active .ViewControls .min-w-36 select {
+  background-color: var(--crmtheme-list-filter-bg, var(--surface-gray-2)) !important;
+  color: var(--crmtheme-list-filter-text, var(--text-ink-gray-8)) !important;
+}
+
+html.crmtheme-active .ViewControls .form-control::placeholder,
+html.crmtheme-active .ViewControls input::placeholder {
+  color: var(--crmtheme-list-filter-placeholder, var(--text-ink-gray-4)) !important;
+}
+
+/* Filter count badge */
+html.crmtheme-active .ViewControls .Badge,
+html.crmtheme-active [class*='Filter'] .Badge {
+  background-color: var(--crmtheme-filter-badge-bg, var(--surface-gray-7)) !important;
+  color: var(--crmtheme-filter-badge-text, var(--text-ink-white)) !important;
+}
+
+/* Column header bar */
+html.crmtheme-active .mb-2.grid.rounded.bg-surface-gray-2,
+html.crmtheme-active .ListHeader,
+html.crmtheme-active th,
+html.crmtheme-active thead {
+  background-color: var(--crmtheme-table-header-bg, var(--surface-gray-2)) !important;
+}
+
+html.crmtheme-active .mb-2.grid.rounded.bg-surface-gray-2 .text-ink-gray-5,
+html.crmtheme-active .ListHeader .text-ink-gray-5 {
+  color: var(--crmtheme-table-header-text, var(--text-ink-gray-5)) !important;
+}
+
+/* List body area */
+html.crmtheme-active .ListRows,
+html.crmtheme-active .h-full.overflow-y-auto:has(.ListRow) {
+  background-color: var(--crmtheme-table-body-bg, transparent);
+}
+
+/* Row text — primary column (first) vs secondary columns */
+html.crmtheme-active .ListRows .text-ink-gray-9 {
+  color: var(--crmtheme-table-body-text, var(--text-ink-gray-9)) !important;
+}
+
+html.crmtheme-active .ListRows .text-ink-gray-7 {
+  color: var(--crmtheme-table-body-secondary-text, var(--text-ink-gray-7)) !important;
+}
+
+html.crmtheme-active .ListRows svg,
+html.crmtheme-active .ListRows .h-4.w-4 {
+  color: var(--crmtheme-table-icon-color, var(--text-ink-gray-7));
+}
+
+/* Row states */
+html.crmtheme-active .ListRows .hover\:bg-surface-menu-bar:hover {
+  background-color: var(--crmtheme-list-row-hover, var(--surface-menu-bar)) !important;
+}
+
+html.crmtheme-active .ListRows .bg-surface-gray-2:not(.mb-2) {
+  background-color: var(--crmtheme-list-row-selected, var(--surface-gray-2)) !important;
+}
+
+html.crmtheme-active .ListRows .bg-surface-gray-2.hover\:bg-surface-gray-3:hover {
+  background-color: var(--crmtheme-list-row-selected-hover, var(--surface-gray-3)) !important;
+}
+
+/* Row divider lines */
+html.crmtheme-active .ListRows .border-outline-gray-1,
+html.crmtheme-active .ListRows .border-t {
+  border-color: var(--crmtheme-table-row-border, var(--outline-gray-1)) !important;
+}
+
+/* Legacy HTML tables (if any) */
+html.crmtheme-active tbody tr:hover {
+  background-color: var(--crmtheme-list-row-hover, var(--surface-gray-2));
+}
+
+/* Kanban columns */
+html.crmtheme-active .kanban-column,
+html.crmtheme-active [class*='Kanban'] .rounded-lg.bg-surface-gray-1,
+html.crmtheme-active .bg-surface-gray-1.rounded-lg {
+  background-color: var(--crmtheme-kanban-column, var(--surface-gray-1));
+}
+
+/* Danger menu items */
+html.crmtheme-active .text-ink-red-3.hover\:bg-ink-red-1:hover,
+html.crmtheme-active [class*='text-ink-red']:hover {
+  background-color: var(--surface-red-2);
+  color: var(--text-ink-red-4);
+}
+
+/* Dialog / modal border */
+html.crmtheme-active [role='dialog'],
+html.crmtheme-active .Dialog {
+  border-color: var(--crmtheme-modal-border, var(--outline-gray-modals));
+}
